@@ -125,47 +125,27 @@ Every module is implemented using the most appropriate data structure to ensure 
 
 # Project Structure
 
+The current repository keeps source files and sample data at the root:
+
 ```text
 .
 ├── main.cpp
-├── SystemIntegrator.*
-├── Navigation/
-│   ├── Graph.*
-│   ├── BFS.*
-│   ├── DFS.*
-│   └── Dijkstra.*
-│
-├── Emergency/
-│   ├── EmergencyDispatcher.*
-│   ├── MaxHeap.*
-│   └── Queue.*
-│
-├── Inventory/
-│   ├── ResourceManager.*
-│   ├── DynamicArray.*
-│   ├── BST.*
-│   ├── AVL.*
-│   └── HashTable.*
-│
-├── Archive/
-│   ├── Huffman.*
-│   └── FileHandler.*
-│
-├── Vehicle/
-│   ├── Vehicle.*
-│   ├── Ambulance.*
-│   ├── Truck.*
-│   └── ElectricBike.*
-│
-├── map.txt
-├── inventory.txt
-├── demand_history.txt
-├── citizens.txt
-├── logs.txt
-├── compressedLogs.txt
-├── restoredLogs.txt
+├── SystemIntegrator.h
+├── Graph.h
+├── NavigationSystem.h
+├── EmergencyDispatcher.h
+├── ResourceManager.h
+├── AVL.h, BST.h, HashTable.h
+├── MinHeap.h, MaxHeap.h
+├── Huffman.h, ArchiveSystem.h
+├── Vehicle.h
+├── citizens.txt, inventory.txt, map.txt
+├── demand_history.txt, logs.txt
 └── README.md
 ```
+
+Additional supporting headers and sample text files are present at the repository root. The directories shown in an earlier version of this README are not present in the current project.
+
 
 ---
 
@@ -212,10 +192,10 @@ The project demonstrates practical implementation of:
 
 ## Compilation
 
-Compile all source files using:
+Compile from the repository root (the main C++ translation unit is `main.cpp`):
 
 ```bash
-g++ -std=c++11 *.cpp -o NexusGrid
+g++ -std=c++11 main.cpp -o NexusGrid
 ```
 
 ---
